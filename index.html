@@ -30,6 +30,11 @@
     header a { color:inherit }
     header a:focus-visible { outline-color:#cceda7 }
     section { padding:clamp(2rem,6vw,3.5rem) 0; scroll-margin-top:1rem }
+    #support { scroll-margin-top:10rem }
+    @media (min-width:23rem) and (min-height:24rem) {
+      header { position:sticky; top:0; z-index:1 }
+      section { scroll-margin-top:4.5rem }
+    }
     section + section { border-top:1px solid var(--line) }
     h1,h2 { margin:0 0 1rem; font:normal clamp(2rem,6vw,3rem)/1.1 Georgia,serif }
     p { margin:0 0 1.15rem } p:last-child { margin-bottom:0 }
